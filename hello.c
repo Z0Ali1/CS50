@@ -2,6 +2,7 @@
 #include <stdio.h>
 int main(void)
 {
-    string answer = get_string("whats ur name? ");
-    printf("hello, %s \n ", answer );
+    string name = get_string("Whats your name? ");
+    printf("hello, %s /n" name );
 }
+
