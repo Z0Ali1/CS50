@@ -2,8 +2,20 @@
 #include <stdio.h>
 int main(void)
 {
-  string change = get_string("enter change amount: ")
-  while 
+  int change = get_int("enter change amount: ");
+  int total;
+  int count;
+
+  if (change > 25) {
+    total = 25 - change
+    count ++
+  }
+ else if(change > 10) {
+    total = 10-change
+    count+ +
+ }
+
+
 
 
 }
