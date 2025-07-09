@@ -7,15 +7,21 @@ int main(void)
   int count;
 
   if (change > 25) {
-    total = 25 - change
+    change = change - 25
     count ++
   }
- else if(change > 10) {
-    total = 10-change
-    count+ +
+ else if(change > 10 ) {
+    change = change - 10
+    count++
  }
-
-
+else if(change > 5){
+    change = change - 5
+    count++
+}
+else(change> 1){
+change = change - 1
+}
+printf(count);
 
 
 }
