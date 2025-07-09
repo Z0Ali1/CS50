@@ -2,8 +2,9 @@
 #include <stdio.h>
 int main(void)
 {
-    string name = get_string("Whats your name? ");
-   printf("hello, %s\n", name);
+  string change = get_string("enter change amount: ")
+  while 
+
 
 }
 
